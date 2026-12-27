@@ -21,7 +21,7 @@ spec:
   - name: https
     port: 443
     protocol: HTTPS
-    hostname: "*.daws92s.store" # eks search for this certificate in ACM
+    hostname: "*.mithul.space" # eks search for this certificate in ACM
     allowedRoutes:
       namespaces:
         from: Same
