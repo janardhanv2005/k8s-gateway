@@ -73,7 +73,7 @@ spec:
   - name: roboshop
     sectionName: https
   hostnames:
-  - app2.daws92s.store
+  - app2.mithul.space
   rules:
   - matches:
     - path:

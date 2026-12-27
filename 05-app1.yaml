@@ -73,7 +73,7 @@ spec:
   - name: roboshop
     sectionName: https # listener
   hostnames:
-  - app1.daws92s.store # if some one hits app1.daws92s.store on https listener
+  - app1.mithul.space # if some one hits app1.mithul.space on https listener
   rules:
   - matches:
     - path:
